@@ -1,0 +1,110 @@
+[
+  {
+    "data": "2026-11-10 19:18:31",
+    "sessao": "2026-11-10 19:17:50",
+    "origem": "pergunta",
+    "pergunta": "meu produto chegou com defeito",
+    "id_orientacao": 2,
+    "encontrou": true,
+    "ajudou": true,
+    "tentativas": 1,
+    "tempo_segundos": 38.5,
+    "facilidade": null
+  },
+  {
+    "data": "2026-11-10 19:19:48",
+    "sessao": "2026-11-10 19:17:50",
+    "origem": "pergunta",
+    "pergunta": "abs",
+    "id_orientacao": null,
+    "encontrou": false,
+    "ajudou": false,
+    "tentativas": 2,
+    "tempo_segundos": 76.5,
+    "facilidade": null
+  },
+  {
+    "data": "2026-11-10 19:24:20",
+    "sessao": "2026-11-10 19:17:50",
+    "origem": "categoria",
+    "pergunta": "Caí em um golpe no Pix",
+    "id_orientacao": 7,
+    "encontrou": true,
+    "ajudou": true,
+    "tentativas": 1,
+    "tempo_segundos": 25.1,
+    "facilidade": null
+  },
+  {
+    "data": "2026-11-10 19:24:35",
+    "sessao": "2026-11-10 19:17:50",
+    "origem": "categoria",
+    "pergunta": "Produto chegou com defeito",
+    "id_orientacao": 2,
+    "encontrou": true,
+    "ajudou": true,
+    "tentativas": 1,
+    "tempo_segundos": 12.3,
+    "facilidade": null
+  },
+  {
+    "data": "2026-11-10 19:24:49",
+    "sessao": "2026-11-10 19:17:50",
+    "origem": "categoria",
+    "pergunta": "Quando e como procurar o Procon",
+    "id_orientacao": 6,
+    "encontrou": true,
+    "ajudou": true,
+    "tentativas": 1,
+    "tempo_segundos": 12.4,
+    "facilidade": null
+  },
+  {
+    "data": "2026-11-10 19:34:13",
+    "sessao": "2026-11-10 19:33:55",
+    "origem": "pergunta",
+    "pergunta": "o celular veio rachado",
+    "id_orientacao": 2,
+    "encontrou": true,
+    "ajudou": true,
+    "tentativas": 1,
+    "tempo_segundos": 17.0,
+    "facilidade": null
+  },
+  {
+    "data": "2026-11-10 20:30:05",
+    "sessao": "2026-11-10 20:29:47",
+    "origem": "pergunta",
+    "pergunta": "meu produto chegou com defeito",
+    "id_orientacao": 2,
+    "encontrou": true,
+    "ajudou": true,
+    "tentativas": 1,
+    "tempo_segundos": 15.7,
+    "facilidade": null
+  },
+  {
+    "data": "2026-11-10 20:30:44",
+    "sessao": "2026-11-10 20:29:47",
+    "origem": "pergunta",
+    "pergunta": "abc",
+    "id_orientacao": null,
+    "encontrou": false,
+    "ajudou": false,
+    "tentativas": 2,
+    "tempo_segundos": 33.8,
+    "facilidade": null
+  },
+  {
+    "data": "2026-11-10 20:30:51",
+    "sessao": "2026-11-10 20:29:47",
+    "origem": "categoria",
+    "pergunta": "Caí em um golpe no Pix",
+    "id_orientacao": 7,
+    "encontrou": true,
+    "ajudou": true,
+    "tentativas": 1,
+    "tempo_segundos": 4.3,
+    "facilidade": null
+  }
+]

@@ -1,0 +1,7 @@
+﻿data,sessao,origem,pergunta,id_orientacao,encontrou,ajudou,tentativas,tempo_segundos,facilidade
+2026-11-10 19:18:31,2026-11-10 19:17:50,pergunta,meu produto chegou com defeito,2,True,True,1,38.5,
+2026-11-10 19:19:48,2026-11-10 19:17:50,pergunta,abs,,False,False,2,76.5,
+2026-11-10 19:24:20,2026-11-10 19:17:50,categoria,Caí em um golpe no Pix,7,True,True,1,25.1,
+2026-11-10 19:24:35,2026-11-10 19:17:50,categoria,Produto chegou com defeito,2,True,True,1,12.3,
+2026-11-10 19:24:49,2026-11-10 19:17:50,categoria,Quando e como procurar o Procon,6,True,True,1,12.4,
+2026-11-10 19:34:13,2026-11-10 19:33:55,pergunta,o celular veio rachado,2,True,True,1,17.0,
